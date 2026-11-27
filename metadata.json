@@ -1,0 +1,6 @@
+{
+  "name": "Moon Studio Drone Simulator",
+  "description": "Real-time 3D drone flight simulator with PBR environments, dynamic weather, day/night cycles, professional aerial camera, and failure simulation by Moon Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

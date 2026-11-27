@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="moon_bg_main">#FF070B14</color>
+    <color name="moon_bg_secondary">#FF0D1424</color>
+    <color name="moon_surface">#FF1E2A44</color>
+    <color name="moon_primary">#FF2F8BFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
